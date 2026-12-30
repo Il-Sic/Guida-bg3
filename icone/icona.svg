@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2268"/><stop offset=".62" stop-color="#0b1036"/><stop offset="1" stop-color="#04060f"/></linearGradient>
+<radialGradient id="g" gradientUnits="userSpaceOnUse" cx="604" cy="476" r="496"><stop offset="0" stop-color="#9cf3da" stop-opacity=".6"/><stop offset=".5" stop-color="#5fd9bd" stop-opacity=".2"/><stop offset="1" stop-color="#5fd9bd" stop-opacity="0"/></radialGradient>
+<linearGradient id="l" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf2"/><stop offset="1" stop-color="#e2dcc0"/></linearGradient>
+<mask id="m"><rect width="1024" height="1024" fill="#000"/><circle cx="500" cy="520" r="372" fill="#fff"/><circle cx="600" cy="470" r="318" fill="#000"/></mask>
+</defs>
+<rect width="1024" height="1024" fill="url(#n)"/>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#l)" mask="url(#m)"/>
+<polygon points="604.0,240.0 808.4,358.0 808.4,594.0 604.0,712.0 399.6,594.0 399.6,358.0" fill="#0b1036" stroke="#0b1036" stroke-width="70" stroke-linejoin="round"/><g stroke="#0b1036" stroke-width="14" stroke-linejoin="round"><polygon points="604.0,343.8 726.7,553.9 481.3,553.9" fill="#f1fffb"/><polygon points="604.0,343.8 808.4,358.0 726.7,553.9" fill="#8debd1"/><polygon points="604.0,343.8 399.6,358.0 481.3,553.9" fill="#b9f8e6"/><polygon points="481.3,553.9 726.7,553.9 604.0,712.0" fill="#6fd9bd"/><polygon points="604.0,343.8 604.0,240.0 808.4,358.0" fill="#a7f3dd"/><polygon points="604.0,343.8 604.0,240.0 399.6,358.0" fill="#d3fdf1"/><polygon points="726.7,553.9 808.4,358.0 808.4,594.0" fill="#56c5a8"/><polygon points="726.7,553.9 808.4,594.0 604.0,712.0" fill="#3fa68b"/><polygon points="481.3,553.9 399.6,594.0 399.6,358.0" fill="#86e6cb"/><polygon points="481.3,553.9 399.6,594.0 604.0,712.0" fill="#57c6a9"/></g>
+</svg>
